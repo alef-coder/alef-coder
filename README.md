@@ -1,4 +1,4 @@
-# [Hallefe] <img src="https://i.pinimg.com/originals/4e/06/38/4e0638b20ca3e166762455774fef5f16.gif" width="200px">
+# [Hallefe Daniel] 
 
 Eu sou <strong>Hallefe</strong>, <strong>sou aluno do Senac</strong> 👨🏻‍💻 
 
